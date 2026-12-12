@@ -6,7 +6,7 @@ import type { TestimonialData } from "@/type/section";
 export default function TestimonialSection({ data }: { data: TestimonialData }) {
   const quotes = data.items;
   const [i, setI] = useState(0);
-  useEffect(() => { const t = setInterval(() => setI((x) => (x + 1) % quotes.length), 6500); return () => clearInterval(t); }, []);
+  useEffect(() => { const t = setInterval(() => setI((x) => (x + 1) % quotes.length), 6500); return () => clearInterval(t); }, [quotes.length]);
   const q = quotes[i];
   return (
     <section className="p-3 sm:p-5">
