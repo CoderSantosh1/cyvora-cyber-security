@@ -1,0 +1,1437 @@
+{
+  "common": {
+    "Metadata": {
+      "title": "Cyvora | Managed Cyber Defense",
+      "titleTemplate": "%s | Cyvora",
+      "description": "Cyvora watches your networks, cloud and people around the clock, so attacks are found and stopped before they cost you a single rupee.",
+      "language": "en"
+    },
+    "Header": {
+      "variants": {
+        "CyvoraHeader1": {
+          "logoText": "CYVORA",
+          "logoUrl": "/",
+          "navigation": [
+            {
+              "label": "Home",
+              "url": "/",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "About Us",
+                  "url": "/about/"
+                },
+                {
+                  "label": "Our Team",
+                  "url": "/team/"
+                },
+                {
+                  "label": "Careers",
+                  "url": "/careers/"
+                }
+              ]
+            },
+            {
+              "label": "Services",
+              "url": "/services/",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "Network Security",
+                  "url": "/services/network-security/"
+                },
+                {
+                  "label": "Data Encryption",
+                  "url": "/services/data-encryption/"
+                },
+                {
+                  "label": "Identity & Access",
+                  "url": "/services/identity-access/"
+                },
+                {
+                  "label": "24/7 Threat Monitoring",
+                  "url": "/services/threat-monitoring/"
+                },
+                {
+                  "label": "Cloud Backup & Recovery",
+                  "url": "/services/cloud-backup/"
+                },
+                {
+                  "label": "Penetration Testing",
+                  "url": "/services/penetration-testing/"
+                }
+              ]
+            },
+            {
+              "label": "Solutions",
+              "url": "/solutions/",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "Startups & SMEs",
+                  "url": "/solutions/startups/"
+                },
+                {
+                  "label": "Healthcare & Hospitals",
+                  "url": "/solutions/healthcare/"
+                },
+                {
+                  "label": "Fintech & Finance",
+                  "url": "/solutions/financial-services/"
+                }
+              ]
+            },
+            {
+              "label": "Case Studies",
+              "url": "/case-studies/"
+            },
+            {
+              "label": "Blog",
+              "url": "/blog/"
+            },
+            {
+              "label": "Contact",
+              "url": "/contact/"
+            }
+          ],
+          "ctaText": "Book Free Audit",
+          "ctaUrl": "/book-audit/"
+        }
+      }
+    },
+    "Footer": {
+      "variants": {
+        "CyvoraFooter1": {
+          "logoText": "CYVORA",
+          "description": "Managed cyber security for growing Indian businesses. Monitoring, response and compliance under one roof.",
+          "company": [
+            {
+              "label": "About Us",
+              "url": "/about/"
+            },
+            {
+              "label": "Our Team",
+              "url": "/team/"
+            },
+            {
+              "label": "Careers",
+              "url": "/careers/"
+            },
+            {
+              "label": "Case Studies",
+              "url": "/case-studies/"
+            },
+            {
+              "label": "Contact",
+              "url": "/contact/"
+            }
+          ],
+          "services": [
+            {
+              "label": "Network Security",
+              "url": "/services/network-security/"
+            },
+            {
+              "label": "Cloud Security",
+              "url": "/services/cloud-backup/"
+            },
+            {
+              "label": "24/7 Monitoring",
+              "url": "/services/threat-monitoring/"
+            },
+            {
+              "label": "Penetration Testing",
+              "url": "/services/penetration-testing/"
+            },
+            {
+              "label": "Compliance",
+              "url": "/solutions/financial-services/"
+            }
+          ],
+          "contact": {
+            "address": "4th Floor, Tech Park, Bengaluru 560001",
+            "phone": "+91 98XXX XXXXX",
+            "phoneLink": "tel:+9198XXXXXXXX",
+            "email": "hello@cyvora.example",
+            "social": [
+              {
+                "label": "Facebook",
+                "url": "#"
+              },
+              {
+                "label": "LinkedIn",
+                "url": "#"
+              },
+              {
+                "label": "Instagram",
+                "url": "#"
+              },
+              {
+                "label": "X",
+                "url": "#"
+              }
+            ]
+          },
+          "legalLinks": [
+            {
+              "label": "Privacy Policy",
+              "url": "/privacy-policy/"
+            },
+            {
+              "label": "Terms of Use",
+              "url": "/terms/"
+            },
+            {
+              "label": "Cookie Policy",
+              "url": "/cookie-policy/"
+            }
+          ],
+          "copyright": "© 2026 Cyvora. All rights reserved.Powred by",
+          "label": "Lestow",
+          "url": "https://www.lestow.com"
+        }
+      }
+    }
+  },
+  "categories": {
+    "Cybersecurity": {
+      "sections": {
+        "Banner": {
+          "variants": {
+            "CyvoraBanner1": {
+              "tagline": "Managed Cyber Defense",
+              "title": "ZERO BREACH",
+              "description": "Cyvora watches your networks, cloud and people around the clock, so attacks are found and stopped before they cost you a single rupee.",
+              "image": "/image/home/hero.webp",
+              "buttons": [
+                {
+                  "label": "Get Protected",
+                  "url": "/book-audit/",
+                  "variant": "solid"
+                },
+                {
+                  "label": "Explore Services",
+                  "url": "/services/",
+                  "variant": "outline"
+                }
+              ],
+              "stats": [
+                {
+                  "value": "1,900+",
+                  "label": "Clients Protected"
+                },
+                {
+                  "value": "22M+",
+                  "label": "Attacks Stopped"
+                },
+                {
+                  "value": "12 min",
+                  "label": "Avg. Response Time"
+                },
+                {
+                  "value": "24/7",
+                  "label": "Security Operations"
+                }
+              ]
+            }
+          }
+        },
+        "PageBanner": {
+          "variants": {
+            "CyvoraAboutPageBanner1": {
+              "label": "About Us",
+              "title": "Security people you can actually call",
+              "description": "Cyvora began in 2014 with a simple idea: every Indian business deserves the same protection as a bank.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": []
+            },
+            "CyvoraServicesPageBanner1": {
+              "label": "Our Services",
+              "title": "Complete protection for every layer",
+              "description": "From your office network to your cloud apps and your team’s inboxes, we cover the gaps attackers look for.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Services",
+                  "url": "/services/"
+                }
+              ]
+            },
+            "CyvoraServiceDetailPageBanner1": {
+              "label": "Our Services",
+              "title": "",
+              "description": "",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Services",
+                  "url": "/services/"
+                }
+              ]
+            },
+            "CyvoraSolutionsPageBanner1": {
+              "label": "Solutions",
+              "title": "Security shaped around your industry",
+              "description": "Different sectors face different attackers. Pick the programme that fits how you work.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Solutions",
+                  "url": "/solutions/"
+                }
+              ]
+            },
+            "CyvoraSolutionDetailPageBanner1": {
+              "label": "Solutions",
+              "title": "",
+              "description": "",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Solutions",
+                  "url": "/solutions/"
+                }
+              ]
+            },
+            "CyvoraCaseStudiesPageBanner1": {
+              "label": "Case Studies",
+              "title": "Real results for real businesses",
+              "description": "A look at how we helped teams like yours recover, harden and grow with confidence.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Case Studies",
+                  "url": "/case-studies/"
+                }
+              ]
+            },
+            "CyvoraCaseDetailPageBanner1": {
+              "label": "",
+              "title": "",
+              "description": "",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Case Studies",
+                  "url": "/case-studies/"
+                }
+              ]
+            },
+            "CyvoraBlogPageBanner1": {
+              "label": "Latest Insights",
+              "title": "Security news and practical guides",
+              "description": "Threat reports, how-tos and compliance explainers from the Cyvora team.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Blog",
+                  "url": "/blog/"
+                }
+              ]
+            },
+            "CyvoraBlogDetailPageBanner1": {
+              "label": "",
+              "title": "",
+              "description": "",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Blog",
+                  "url": "/blog/"
+                }
+              ]
+            },
+            "CyvoraPricingPageBanner1": {
+              "label": "Pricing",
+              "title": "Simple plans for every stage of growth",
+              "description": "Pick a plan today and change it any time. Every plan includes onboarding and a free security audit.",
+              "image": "/image/pricing/pricing.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Pricing",
+                  "url": "/pricing/"
+                }
+              ]
+            },
+            "CyvoraFaqPageBanner1": {
+              "label": "FAQ",
+              "title": "Questions we hear every week",
+              "description": "Quick answers about onboarding, pricing, compliance and incident response.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "FAQ",
+                  "url": "/faq/"
+                }
+              ]
+            },
+            "CyvoraTeamPageBanner1": {
+              "label": "Our Team",
+              "title": "Meet the defenders behind Cyvora",
+              "description": "Certified analysts, ethical hackers and cloud engineers working on your side every day.",
+              "image": "/image/common/team.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Our Team",
+                  "url": "/team/"
+                }
+              ]
+            },
+            "CyvoraCareersPageBanner1": {
+              "label": "Careers",
+              "title": "Build the future of cyber defence",
+              "description": "Join a team that stops real attacks every day and invests in your growth.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Careers",
+                  "url": "/careers/"
+                }
+              ]
+            },
+            "CyvoraContactPageBanner1": {
+              "label": "Contact",
+              "title": "Get in touch with our team",
+              "description": "Questions about services, pricing or support? Send us a message and we will reply within one working day.",
+              "image": "/image/contact/contact.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Contact",
+                  "url": "/contact/"
+                }
+              ]
+            },
+            "CyvoraBookAuditPageBanner1": {
+              "label": "Book Free Audit",
+              "title": "Find your weak spots before attackers do",
+              "description": "Choose a time that suits you and we will run your free 30-minute risk audit.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Book Free Audit",
+                  "url": "/book-audit/"
+                }
+              ]
+            },
+            "CyvoraLegalPageBanner1": {
+              "label": "Legal",
+              "title": "",
+              "description": "Last updated 1 December 2026.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": []
+            },
+            "CyvoraNotFoundPageBanner1": {
+              "label": "Error 404",
+              "title": "This page has been quarantined",
+              "description": "The page you are looking for does not exist or has moved. Head back home and we will keep you safe.",
+              "image": "/image/home/hero.webp",
+              "breadcrumbs": []
+            }
+          }
+        },
+        "AboutStory": {
+          "variants": {
+            "CyvoraAboutStory1": {
+              "label": "About Us",
+              "title": "We stop threats before they become headlines.",
+              "image": "/image/about/about.webp",
+              "imageAlt": "Security analysts monitoring threats",
+              "badge": {
+                "value": "12+",
+                "lines": [
+                  "Years defending",
+                  "Indian businesses"
+                ]
+              },
+              "points": [
+                "ISO 27001 and SOC 2 ready processes",
+                "CERT-In empanelled security auditors",
+                "Dedicated analyst for every client"
+              ],
+              "ctaText": "Discover Our Story",
+              "ctaUrl": "/about/"
+            }
+          }
+        },
+        "Brands": {
+          "variants": {
+            "CyvoraBrands1": {
+              "title": "Trusted by 1,900+ growing companies",
+              "brands": [
+                "Northwind",
+                "Lumora",
+                "Quantix",
+                "Voltedge",
+                "Helixa",
+                "Orbitly"
+              ]
+            }
+          }
+        },
+        "CompanyStatistics": {
+          "variants": {
+            "CyvoraAboutStats1": {
+              "stats": [
+                {
+                  "value": "1,900+",
+                  "label": "Clients Protected"
+                },
+                {
+                  "value": "22M+",
+                  "label": "Attacks Stopped"
+                },
+                {
+                  "value": "12 min",
+                  "label": "Avg. Response Time"
+                },
+                {
+                  "value": "120+",
+                  "label": "Certified Experts"
+                }
+              ]
+            },
+            "CyvoraCaseStats1": {
+              "stats": [
+                {
+                  "value": "1,900+",
+                  "label": "Clients Protected"
+                },
+                {
+                  "value": "22M+",
+                  "label": "Attacks Stopped"
+                },
+                {
+                  "value": "12 min",
+                  "label": "Avg. Response Time"
+                },
+                {
+                  "value": "98%",
+                  "label": "Client Retention"
+                }
+              ]
+            }
+          }
+        },
+        "Values": {
+          "variants": {
+            "CyvoraValues1": {
+              "label": "Our Values",
+              "title": "What we stand for",
+              "items": [
+                {
+                  "title": "Clarity",
+                  "text": "We explain risk in plain language, never jargon."
+                },
+                {
+                  "title": "Speed",
+                  "text": "Minutes matter. We built every process around fast response."
+                },
+                {
+                  "title": "Ownership",
+                  "text": "Your incident is our incident, from first alert to final report."
+                }
+              ]
+            }
+          }
+        },
+        "ServiceListing": {
+          "variants": {
+            "CyvoraServiceListing1": {
+              "label": "Our Services",
+              "title": "Complete protection for every layer of your business",
+              "description": "From your office network to your cloud apps and your team’s inboxes, we cover the gaps attackers look for.",
+              "services": [
+                {
+                  "id": "network-security",
+                  "title": "Network Security",
+                  "icon": "shield",
+                  "short": "Firewalls, segmentation and intrusion prevention that keep attackers out of your core systems.",
+                  "intro": "We design, deploy and run the perimeter and internal defences that stop intruders at the door and contain them if they get in.",
+                  "image": "/image/services/network-security.webp",
+                  "points": [
+                    "Next-gen managed firewalls",
+                    "Network segmentation and micro-perimeters",
+                    "Intrusion detection and prevention",
+                    "VPN and secure remote access",
+                    "Quarterly rule and policy review"
+                  ],
+                  "stats": [
+                    {
+                      "value": "99.98%",
+                      "label": "Threats blocked at the edge"
+                    },
+                    {
+                      "value": "< 5 min",
+                      "label": "Policy change turnaround"
+                    }
+                  ]
+                },
+                {
+                  "id": "data-encryption",
+                  "title": "Data Encryption",
+                  "icon": "lock",
+                  "short": "End-to-end encryption for files, databases and backups, at rest and in transit.",
+                  "intro": "Even if data is stolen it stays unreadable. We encrypt what matters and manage the keys so your team never has to.",
+                  "image": "/image/services/data-encryption.webp",
+                  "points": [
+                    "Disk, file and database encryption",
+                    "TLS everywhere with certificate management",
+                    "Hardware-backed key management",
+                    "Data classification and discovery",
+                    "Encrypted email and file sharing"
+                  ],
+                  "stats": [
+                    {
+                      "value": "AES-256",
+                      "label": "Standard on every plan"
+                    },
+                    {
+                      "value": "100%",
+                      "label": "Keys held in India"
+                    }
+                  ]
+                },
+                {
+                  "id": "identity-access",
+                  "title": "Identity & Access",
+                  "icon": "user",
+                  "short": "Single sign-on, MFA and role-based access so only the right people get in.",
+                  "intro": "Most breaches start with a stolen password. We put strong identity controls in front of every app, device and admin account.",
+                  "image": "/image/services/identity-access.webp",
+                  "points": [
+                    "Single sign-on for every business app",
+                    "Multi-factor authentication rollout",
+                    "Role-based and just-in-time access",
+                    "Privileged access management",
+                    "Joiner, mover and leaver automation"
+                  ],
+                  "stats": [
+                    {
+                      "value": "99%",
+                      "label": "Fewer account takeovers"
+                    },
+                    {
+                      "value": "1 login",
+                      "label": "For all your apps"
+                    }
+                  ]
+                },
+                {
+                  "id": "threat-monitoring",
+                  "title": "24/7 Threat Monitoring",
+                  "icon": "pulse",
+                  "short": "Our security operations centre watches every alert and acts in minutes, day or night.",
+                  "intro": "Real analysts, not just dashboards. Our SOC triages every alert, investigates what matters and responds before damage spreads.",
+                  "image": "/image/services/threat-monitoring.webp",
+                  "points": [
+                    "24/7 managed SOC with named analysts",
+                    "SIEM and endpoint detection",
+                    "Threat intelligence matched to your sector",
+                    "Guided incident response playbooks",
+                    "Weekly and monthly executive reports"
+                  ],
+                  "stats": [
+                    {
+                      "value": "12 min",
+                      "label": "Average response time"
+                    },
+                    {
+                      "value": "24/7",
+                      "label": "Analysts on shift"
+                    }
+                  ]
+                },
+                {
+                  "id": "cloud-backup",
+                  "title": "Cloud Backup & Recovery",
+                  "icon": "cloud",
+                  "short": "Automated, tested backups that bring you back online fast after any incident.",
+                  "intro": "Ransomware loses its power when you can restore in hours. We back up, isolate and rehearse recovery until it is routine.",
+                  "image": "/image/services/cloud-backup.webp",
+                  "points": [
+                    "Immutable, air-gapped backups",
+                    "Hourly snapshots for critical systems",
+                    "Monthly restore drills with proof",
+                    "Disaster recovery runbooks",
+                    "India-region storage options"
+                  ],
+                  "stats": [
+                    {
+                      "value": "< 4 hrs",
+                      "label": "Typical full recovery"
+                    },
+                    {
+                      "value": "30 days",
+                      "label": "Immutable retention"
+                    }
+                  ]
+                },
+                {
+                  "id": "penetration-testing",
+                  "title": "Penetration Testing",
+                  "icon": "bug",
+                  "short": "Ethical hackers test your apps and networks the way real attackers would.",
+                  "intro": "Find the holes before criminals do. Our OSCP-certified testers attack your systems safely and hand you a clear fix list.",
+                  "image": "/image/services/penetration-testing.webp",
+                  "points": [
+                    "Web, mobile and API testing",
+                    "Internal and external network tests",
+                    "Cloud configuration reviews",
+                    "Social engineering and phishing drills",
+                    "Free re-test after fixes"
+                  ],
+                  "stats": [
+                    {
+                      "value": "500+",
+                      "label": "Tests delivered"
+                    },
+                    {
+                      "value": "48 hrs",
+                      "label": "Draft report turnaround"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "ServiceDetailSettings": {
+          "variants": {
+            "ServiceDetailContentSection": {
+              "titlePrefix": "How",
+              "titleSuffix": "works with Cyvora",
+              "ctaText": "Request a Quote",
+              "ctaUrl": "/contact/"
+            },
+            "RelatedServicesSection": {
+              "label": "Related",
+              "title": "Other ways we protect you",
+              "count": 3
+            }
+          }
+        },
+        "SolutionListing": {
+          "variants": {
+            "CyvoraSolutionListing1": {
+              "solutions": [
+                {
+                  "id": "startups",
+                  "title": "Startups & SMEs",
+                  "icon": "shield",
+                  "short": "Enterprise-grade protection sized and priced for growing teams.",
+                  "intro": "You do not need a security department to be secure. We give fast-growing teams the essentials, then add layers as you scale.",
+                  "points": [
+                    "Security setup in under two weeks",
+                    "Investor and customer questionnaire support",
+                    "Predictable monthly pricing",
+                    "A single analyst who knows your stack"
+                  ]
+                },
+                {
+                  "id": "healthcare",
+                  "title": "Healthcare & Hospitals",
+                  "icon": "pulse",
+                  "short": "Protect patient data and keep clinical systems running without interruption.",
+                  "intro": "Hospitals cannot afford downtime. We secure medical devices, patient records and the networks that connect them.",
+                  "points": [
+                    "Zero trust for clinical networks",
+                    "Medical device visibility",
+                    "DPDP and HIPAA-aligned controls",
+                    "Out-of-hours incident response"
+                  ]
+                },
+                {
+                  "id": "financial-services",
+                  "title": "Fintech & Finance",
+                  "icon": "lock",
+                  "short": "Meet regulator expectations while shipping product at startup speed.",
+                  "intro": "Payments and lending apps are prime targets. We harden cloud workloads and prove compliance without slowing releases.",
+                  "points": [
+                    "PCI DSS and RBI guideline readiness",
+                    "Cloud and API hardening",
+                    "Continuous vulnerability management",
+                    "Audit evidence on demand"
+                  ]
+                }
+              ],
+              "linkText": "Learn more"
+            }
+          }
+        },
+        "SolutionDetailSettings": {
+          "variants": {
+            "SolutionDetailSection": {
+              "titlePrefix": "Built for"
+            }
+          }
+        },
+        "WhyChoose": {
+          "variants": {
+            "CyvoraWhyChoose1": {
+              "label": "Why Choose Us",
+              "title": "Security built for the threats of today",
+              "description": "Businesses pick Cyvora because we cut risk without slowing their teams down.",
+              "image": "/image/home/why.webp",
+              "items": [
+                {
+                  "title": "Certified Experts",
+                  "text": "CISSP, OSCP and CEH certified people working on your account every day.",
+                  "icon": "user"
+                },
+                {
+                  "title": "Proactive Threat Hunting",
+                  "text": "We look for weak spots and early signs of attack before damage is done.",
+                  "icon": "bug"
+                },
+                {
+                  "title": "Always-On Monitoring",
+                  "text": "Real people watch your systems 24 hours a day, 365 days a year.",
+                  "icon": "pulse"
+                },
+                {
+                  "title": "Built Around You",
+                  "text": "Every plan is shaped around your tools, your data and your risks.",
+                  "icon": "shield"
+                },
+                {
+                  "title": "Rapid Response",
+                  "text": "A clear playbook and an average 12-minute response when things go wrong.",
+                  "icon": "lock"
+                },
+                {
+                  "title": "Scales With You",
+                  "text": "Add users, offices and cloud accounts without changing providers.",
+                  "icon": "cloud"
+                }
+              ]
+            }
+          }
+        },
+        "CaseStudyListing": {
+          "variants": {
+            "CyvoraCaseStudyListing1": {
+              "label": "Case Studies",
+              "title": "Real results for real businesses",
+              "description": "A look at how we helped teams like yours recover, harden and grow with confidence.",
+              "cases": [
+                {
+                  "id": "retail-ransomware-recovery",
+                  "title": "Ransomware Recovery for a Retail Chain",
+                  "tag": "Ransomware",
+                  "image": "/image/case-studies/case1.webp",
+                  "summary": "Restored 140 stores in 36 hours and closed the gap that let attackers in.",
+                  "challenge": "A phishing email let ransomware encrypt point-of-sale servers across 140 stores on a festival weekend.",
+                  "solution": "Our response team isolated infected segments, restored from clean backups, rebuilt identity controls and enrolled every endpoint in 24/7 monitoring.",
+                  "results": [
+                    {
+                      "value": "36 hrs",
+                      "label": "Full restoration"
+                    },
+                    {
+                      "value": "0",
+                      "label": "Ransom paid"
+                    },
+                    {
+                      "value": "-94%",
+                      "label": "Phishing click rate"
+                    }
+                  ]
+                },
+                {
+                  "id": "fintech-cloud-hardening",
+                  "title": "Cloud Hardening for a Fintech App",
+                  "tag": "Cloud",
+                  "image": "/image/case-studies/case2.webp",
+                  "summary": "Closed 212 misconfigurations and passed a PCI DSS audit first time.",
+                  "challenge": "A fast-growing lending app had sprawling cloud accounts, open storage buckets and no central visibility.",
+                  "solution": "We mapped every asset, enforced guardrails as code and added continuous posture monitoring tied to their release pipeline.",
+                  "results": [
+                    {
+                      "value": "212",
+                      "label": "Issues fixed"
+                    },
+                    {
+                      "value": "1st time",
+                      "label": "PCI DSS pass"
+                    },
+                    {
+                      "value": "6 wks",
+                      "label": "Start to finish"
+                    }
+                  ]
+                },
+                {
+                  "id": "hospital-zero-trust",
+                  "title": "Zero Trust Rollout for a Hospital Group",
+                  "tag": "Zero Trust",
+                  "image": "/image/case-studies/case3.webp",
+                  "summary": "Segmented 11 hospitals without a single clinical outage.",
+                  "challenge": "Flat networks let one infected workstation threaten patient records and life-critical devices.",
+                  "solution": "Phased segmentation, strong identity for staff and devices, and a monitored break-glass process for emergencies.",
+                  "results": [
+                    {
+                      "value": "11",
+                      "label": "Hospitals secured"
+                    },
+                    {
+                      "value": "0",
+                      "label": "Clinical outages"
+                    },
+                    {
+                      "value": "-81%",
+                      "label": "Lateral movement paths"
+                    }
+                  ]
+                },
+                {
+                  "id": "logistics-soc",
+                  "title": "24/7 SOC for a Logistics Leader",
+                  "tag": "Monitoring",
+                  "image": "/image/case-studies/case4.webp",
+                  "summary": "Cut mean time to respond from 9 hours to 14 minutes.",
+                  "challenge": "A national logistics firm drowned in alerts with a two-person IT team and no night coverage.",
+                  "solution": "Cyvora's SOC took over triage, tuned detections to their operations and set clear escalation paths.",
+                  "results": [
+                    {
+                      "value": "14 min",
+                      "label": "Mean time to respond"
+                    },
+                    {
+                      "value": "-72%",
+                      "label": "Alert noise"
+                    },
+                    {
+                      "value": "24/7",
+                      "label": "Coverage"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "CaseDetailSettings": {
+          "variants": {
+            "CaseDetailSection": {
+              "challengeTitle": "The challenge",
+              "solutionTitle": "Our solution",
+              "moreTitle": "More stories"
+            }
+          }
+        },
+        "Pricing": {
+          "variants": {
+            "CyvoraPricing1": {
+              "label": "Pricing Plans",
+              "title": "Simple plans for every stage of growth",
+              "description": "Pick a plan today and change it any time. Every plan includes onboarding and a free security audit.",
+              "footnote": "Prices are placeholders, excl. GST.",
+              "yearlyDiscount": 0.2,
+              "ctaUrl": "/book-audit/",
+              "plans": [
+                {
+                  "name": "Starter",
+                  "desc": "For small teams getting their basics right.",
+                  "monthly": 9999,
+                  "features": [
+                    "Up to 25 devices",
+                    "Managed firewall",
+                    "Email threat filtering",
+                    "Monthly security report",
+                    "Business-hours support"
+                  ],
+                  "popular": false
+                },
+                {
+                  "name": "Growth",
+                  "desc": "For growing companies with remote teams.",
+                  "monthly": 24999,
+                  "popular": true,
+                  "features": [
+                    "Up to 100 devices",
+                    "Everything in Starter",
+                    "24/7 threat monitoring",
+                    "Endpoint detection",
+                    "Quarterly phishing drills"
+                  ]
+                },
+                {
+                  "name": "Business",
+                  "desc": "For companies with sensitive customer data.",
+                  "monthly": 49999,
+                  "features": [
+                    "Up to 300 devices",
+                    "Everything in Growth",
+                    "Cloud security posture",
+                    "Yearly penetration test",
+                    "Compliance support"
+                  ],
+                  "popular": false
+                },
+                {
+                  "name": "Enterprise",
+                  "desc": "For large teams that need a custom setup.",
+                  "monthly": null,
+                  "features": [
+                    "Unlimited devices",
+                    "Dedicated SOC analyst",
+                    "Custom response playbooks",
+                    "On-site incident team",
+                    "Board-level reporting"
+                  ],
+                  "popular": false
+                }
+              ]
+            }
+          }
+        },
+        "WorkProcess": {
+          "variants": {
+            "CyvoraWorkProcess1": {
+              "label": "How We Work",
+              "title": "Protected in four clear steps",
+              "description": "No long setup projects. Most clients are fully covered within two weeks.",
+              "steps": [
+                {
+                  "number": "01",
+                  "title": "Free Risk Audit",
+                  "text": "We scan your network, cloud and devices and show you where you are exposed."
+                },
+                {
+                  "number": "02",
+                  "title": "Custom Security Plan",
+                  "text": "You get a clear plan with priorities, costs and timelines in plain language."
+                },
+                {
+                  "number": "03",
+                  "title": "Rollout & Hardening",
+                  "text": "Our engineers deploy tools, fix weak spots and train your team."
+                },
+                {
+                  "number": "04",
+                  "title": "24/7 Protection",
+                  "text": "We monitor, report and respond around the clock, so you can focus on growth."
+                }
+              ]
+            }
+          }
+        },
+        "Testimonial": {
+          "variants": {
+            "CyvoraTestimonial1": {
+              "title": "What our clients say about us",
+              "rating": "4.9",
+              "ratingText": "From 640+ verified reviews",
+              "image": "/image/home/testimonial.webp",
+              "items": [
+                {
+                  "quote": "After a phishing attack cost us two days of downtime, Cyvora rebuilt our defences in under two weeks. We have not lost a minute since.",
+                  "name": "Ananya Rao",
+                  "role": "CTO, Northwind Retail"
+                },
+                {
+                  "quote": "Their analysts feel like part of our team. Alerts that used to take us hours now close in minutes, and the monthly reports make board meetings easy.",
+                  "name": "Vikram Desai",
+                  "role": "CISO, Quantix Pay"
+                },
+                {
+                  "quote": "We passed our SOC 2 audit on the first attempt. Cyvora handled the evidence and told us exactly what to fix.",
+                  "name": "Meera Kapoor",
+                  "role": "COO, Lumora Health"
+                }
+              ]
+            }
+          }
+        },
+        "FaqList": {
+          "variants": {
+            "CyvoraFaq1": {
+              "label": "FAQ",
+              "title": "Questions we hear every week",
+              "faqs": [
+                {
+                  "question": "How fast can you start protecting us?",
+                  "answer": "Most clients get the free audit within 3 working days and full coverage within two weeks."
+                },
+                {
+                  "question": "Do you work with small businesses?",
+                  "answer": "Yes. Our Starter plan is built for teams of 10 to 25 people and includes a managed firewall and email protection."
+                },
+                {
+                  "question": "Will your tools slow down our systems?",
+                  "answer": "No. Our agents are lightweight and we tune every rollout around your busiest hours."
+                },
+                {
+                  "question": "Can you help us pass a compliance audit?",
+                  "answer": "Yes. We prepare evidence and close gaps for ISO 27001, SOC 2, PCI DSS and the DPDP Act."
+                },
+                {
+                  "question": "What happens if we get attacked?",
+                  "answer": "Our response team isolates the threat, restores your systems and walks you through what happened."
+                },
+                {
+                  "question": "Do we need to buy new hardware?",
+                  "answer": "Usually not. We work with what you already run and only recommend hardware when it clearly pays off."
+                },
+                {
+                  "question": "Is our data stored in India?",
+                  "answer": "Yes. Logs and backups can be kept in Indian data centres on every plan."
+                },
+                {
+                  "question": "Can we cancel or change our plan?",
+                  "answer": "Yes. Switch plans any time and cancel with 30 days' notice. No lock-in."
+                }
+              ]
+            }
+          }
+        },
+        "CtaBanner": {
+          "variants": {
+            "CyvoraCta1": {
+              "title": "Find your weak spots before attackers do",
+              "text": "Book a free 30-minute risk audit. No sales pitch, just a clear report on where you stand.",
+              "image": "/image/home/cta.webp",
+              "buttons": [
+                {
+                  "label": "Book Free Audit",
+                  "url": "/book-audit/",
+                  "variant": "solid"
+                },
+                {
+                  "label": "View Pricing",
+                  "url": "/pricing/",
+                  "variant": "outline"
+                }
+              ]
+            }
+          }
+        },
+        "Blog": {
+          "variants": {
+            "CyvoraBlog1": {
+              "label": "Latest Insights",
+              "title": "Security news and practical guides",
+              "buttonText": "View All Articles",
+              "buttonUrl": "/blog/",
+              "relatedTitle": "Keep reading",
+              "posts": [
+                {
+                  "id": "phishing-tricks-indian-smes-2026",
+                  "day": "08",
+                  "month": "Dec",
+                  "tag": "Threat Report",
+                  "read": "6 min read",
+                  "image": "/image/blog/blog1.webp",
+                  "title": "5 phishing tricks Indian SMEs fell for in 2026",
+                  "excerpt": "From fake GST notices to cloned vendor invoices, these are the lures that cost businesses the most this year.",
+                  "body": [
+                    "Phishing remains the number one way attackers get into Indian small and mid-sized businesses. This year we investigated more than 300 incidents and five tricks accounted for most of the losses.",
+                    "1. Fake GST and tax notices. Urgent messages with a link to 'file a response' harvest login credentials. Always open government portals by typing the address yourself.",
+                    "2. Cloned vendor invoices. Attackers copy a real supplier's invoice and change only the bank account. Verify any bank change by calling a known number.",
+                    "3. Shared-document lures. A genuine-looking 'document shared with you' page that steals your Microsoft or Google sign-in.",
+                    "4. Courier and customs fees. Small payment requests that lead to card theft.",
+                    "5. Boss impersonation on chat apps. A message from 'the CEO' asking for gift cards or an urgent transfer.",
+                    "The fix is layered: email filtering, multi-factor authentication, a simple payment verification rule and regular phishing drills so staff spot the signs."
+                  ]
+                },
+                {
+                  "id": "secure-your-cloud-in-a-day",
+                  "day": "27",
+                  "month": "Nov",
+                  "tag": "Guide",
+                  "read": "6 min read",
+                  "image": "/image/blog/blog2.webp",
+                  "title": "A simple checklist to secure your cloud in a day",
+                  "excerpt": "Ten quick wins that close the most common cloud misconfigurations before lunch.",
+                  "body": [
+                    "You do not need a month-long project to make a big dent in cloud risk. Work through this checklist in a single day.",
+                    "Turn on multi-factor authentication for every admin and root account. Remove unused access keys and rotate the rest.",
+                    "Block public access on storage buckets unless a bucket is meant to be public, and confirm that list in writing.",
+                    "Enable audit logging in every region and send logs to a separate, locked-down account.",
+                    "Apply least-privilege roles instead of broad admin policies, and review who can create new users.",
+                    "Encrypt databases and snapshots, and test one restore to prove your backups work.",
+                    "Finish by scheduling this checklist every quarter. Drift is the real enemy."
+                  ]
+                },
+                {
+                  "id": "dpdp-act-customer-data",
+                  "day": "14",
+                  "month": "Nov",
+                  "tag": "Compliance",
+                  "read": "6 min read",
+                  "image": "/image/blog/blog3.webp",
+                  "title": "What the DPDP Act means for your customer data",
+                  "excerpt": "A plain-language guide to consent, breach reporting and penalties for Indian businesses.",
+                  "body": [
+                    "The Digital Personal Data Protection Act changes how Indian companies collect, store and share personal data.",
+                    "Consent must be clear, specific and easy to withdraw. Bundled or pre-ticked consent will not meet the standard.",
+                    "Businesses must protect data with reasonable security safeguards and report personal data breaches to the board and affected people.",
+                    "Penalties can reach several hundred crore rupees, so the cost of doing nothing is far higher than the cost of preparing.",
+                    "Start by mapping what personal data you hold, where it lives and who can access it. Then fix retention, consent and incident response in that order."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "TeamMembers": {
+          "variants": {
+            "CyvoraTeam1": {
+              "label": "Leadership",
+              "title": "Experts who have seen it all",
+              "image": "/image/common/team.webp",
+              "members": [
+                {
+                  "name": "Arjun Mehta",
+                  "role": "Founder & CEO",
+                  "bio": "Former CERT-In analyst with 15 years in offensive security."
+                },
+                {
+                  "name": "Priya Nair",
+                  "role": "Chief Security Officer",
+                  "bio": "CISSP-certified leader who built SOCs for two national banks."
+                },
+                {
+                  "name": "Rohan Iyer",
+                  "role": "Head of Penetration Testing",
+                  "bio": "OSCP and OSCE certified, top-ranked on national bug bounty boards."
+                },
+                {
+                  "name": "Sneha Kulkarni",
+                  "role": "Head of Cloud Security",
+                  "bio": "Architect behind cloud hardening programmes for 60+ fintech teams."
+                },
+                {
+                  "name": "Imran Sheikh",
+                  "role": "SOC Director",
+                  "bio": "Leads our 24/7 operations team and incident response playbooks."
+                },
+                {
+                  "name": "Divya Menon",
+                  "role": "Head of Compliance",
+                  "bio": "Guides clients through ISO 27001, SOC 2 and DPDP readiness."
+                }
+              ]
+            }
+          }
+        },
+        "CareerPerks": {
+          "variants": {
+            "CyvoraCareerPerks1": {
+              "label": "Perks",
+              "title": "Why people stay at Cyvora",
+              "items": [
+                "Learning budget for certifications",
+                "Flexible hybrid work",
+                "Health cover for you and family",
+                "Bug bounty and conference sponsorship"
+              ]
+            }
+          }
+        },
+        "CareerListing": {
+          "variants": {
+            "CyvoraCareerListing1": {
+              "label": "Open Roles",
+              "title": "Find your place on the team",
+              "applyText": "Apply",
+              "applyUrl": "/contact/",
+              "jobs": [
+                {
+                  "title": "SOC Analyst (Tier 2)",
+                  "place": "Bengaluru · Hybrid",
+                  "type": "Full-time"
+                },
+                {
+                  "title": "Senior Penetration Tester",
+                  "place": "Remote · India",
+                  "type": "Full-time"
+                },
+                {
+                  "title": "Cloud Security Engineer",
+                  "place": "Bengaluru",
+                  "type": "Full-time"
+                },
+                {
+                  "title": "Customer Success Manager",
+                  "place": "Mumbai · Hybrid",
+                  "type": "Full-time"
+                },
+                {
+                  "title": "Security Research Intern",
+                  "place": "Bengaluru",
+                  "type": "6 months"
+                }
+              ]
+            }
+          }
+        },
+        "ContactInfo": {
+          "variants": {
+            "CyvoraContactInfo1": {
+              "items": [
+                {
+                  "title": "Visit us",
+                  "value": "4th Floor, Tech Park, Bengaluru 560001"
+                },
+                {
+                  "title": "Call us",
+                  "value": "+91 98XXX XXXXX"
+                },
+                {
+                  "title": "Email us",
+                  "value": "hello@cyvora.example"
+                },
+                {
+                  "title": "Support",
+                  "value": "24/7 for existing clients"
+                }
+              ]
+            }
+          }
+        },
+        "ContactForm": {
+          "variants": {
+            "CyvoraContactForm1": {
+              "namePlaceholder": "Full name",
+              "emailPlaceholder": "Work email",
+              "phonePlaceholder": "Phone number",
+              "companyPlaceholder": "Company",
+              "servicePlaceholder": "I am interested in…",
+              "services": [
+                "Free risk audit",
+                "Network security",
+                "Cloud backup & recovery",
+                "24/7 monitoring",
+                "Penetration testing",
+                "Compliance support"
+              ],
+              "messagePlaceholder": "Tell us about your setup",
+              "buttonText": "Send Message",
+              "successTitle": "Thank you, we got your message",
+              "successText": "An analyst will reply within one working day."
+            }
+          }
+        },
+        "BookInfo": {
+          "variants": {
+            "CyvoraBookInfo1": {
+              "title": "What you get",
+              "items": [
+                "30-minute call with a senior analyst",
+                "Scan of your network, cloud and devices",
+                "Plain-language report of your top risks",
+                "No sales pitch, no obligation"
+              ],
+              "footerText": "Just have a question? Use our",
+              "footerLinkText": "contact page",
+              "footerLinkUrl": "/contact/",
+              "footerSuffix": "instead."
+            }
+          }
+        },
+        "BookForm": {
+          "variants": {
+            "CyvoraBookForm1": {
+              "slots": [
+                "10:00 AM",
+                "11:30 AM",
+                "2:00 PM",
+                "3:30 PM",
+                "5:00 PM"
+              ],
+              "areas": [
+                "Network",
+                "Cloud",
+                "Endpoints",
+                "Email & phishing",
+                "Compliance",
+                "Web apps"
+              ],
+              "teamSizes": [
+                "1–25",
+                "26–100",
+                "101–300",
+                "300+"
+              ],
+              "areaTitle": "What should we audit?",
+              "dateTitle": "Pick a date and time",
+              "buttonText": "Confirm Booking",
+              "successTitle": "Your audit is booked",
+              "successText": "We will confirm your {slot} slot by email within a few hours."
+            }
+          }
+        },
+        "LegalPolicy": {
+          "variants": {
+            "PrivacyPolicy": {
+              "title": "Privacy Policy",
+              "slug": "privacy-policy",
+              "updated": "Last updated 1 December 2026.",
+              "sections": [
+                {
+                  "heading": "Information we collect",
+                  "text": "We collect contact details you share through forms, and limited technical data such as browser type and pages visited, to run and improve our services."
+                },
+                {
+                  "heading": "How we use it",
+                  "text": "To respond to enquiries, deliver and secure our services, send updates you ask for and meet legal obligations. We do not sell personal data."
+                },
+                {
+                  "heading": "Data storage and security",
+                  "text": "Data is stored in India-region infrastructure with encryption at rest and in transit and strict access controls."
+                },
+                {
+                  "heading": "Your rights",
+                  "text": "You can ask to access, correct or delete your personal data at any time by writing to hello@cyvora.example."
+                }
+              ]
+            },
+            "TermsOfUse": {
+              "title": "Terms of Use",
+              "slug": "terms",
+              "updated": "Last updated 1 December 2026.",
+              "sections": [
+                {
+                  "heading": "Using this website",
+                  "text": "You may use this site for lawful purposes only. Do not attempt to disrupt it or access areas you are not authorised to use."
+                },
+                {
+                  "heading": "Services",
+                  "text": "Paid services are governed by a separate master services agreement signed with Cyvora."
+                },
+                {
+                  "heading": "Intellectual property",
+                  "text": "All content, logos and designs on this site belong to Cyvora and may not be reused without written permission."
+                },
+                {
+                  "heading": "Liability",
+                  "text": "This site is provided as is. Prices shown are placeholders and exclude GST."
+                }
+              ]
+            },
+            "CookiePolicy": {
+              "title": "Cookie Policy",
+              "slug": "cookie-policy",
+              "updated": "Last updated 1 December 2026.",
+              "sections": [
+                {
+                  "heading": "What are cookies",
+                  "text": "Small files stored on your device that help a website remember your preferences."
+                },
+                {
+                  "heading": "How we use them",
+                  "text": "We use only essential cookies and privacy-friendly analytics. We do not use advertising cookies."
+                },
+                {
+                  "heading": "Managing cookies",
+                  "text": "You can block or delete cookies in your browser settings. The site will still work."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
