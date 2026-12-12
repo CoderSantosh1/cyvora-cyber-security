@@ -149,10 +149,10 @@
             }
           ],
           "contact": {
-            "address": "4th Floor, Tech Park, Bengaluru 560001",
-            "phone": "+91 98XXX XXXXX",
-            "phoneLink": "tel:+9198XXXXXXXX",
-            "email": "hello@cyvora.example",
+            "address": "4th Floor, Tech Park, USA ",
+            "phone": "+1 0000 00000",
+            "phoneLink": "tel:+10000000000",
+            "email": "info@xyz.com",
             "social": [
               {
                 "label": "Facebook",
@@ -1272,15 +1272,15 @@
               "items": [
                 {
                   "title": "Visit us",
-                  "value": "4th Floor, Tech Park, Bengaluru 560001"
+                  "value": "4th Floor, Tech Park, USA "
                 },
                 {
                   "title": "Call us",
-                  "value": "+91 98XXX XXXXX"
+                  "value": "+1 0000 00000"
                 },
                 {
                   "title": "Email us",
-                  "value": "hello@cyvora.example"
+                  "value": "info@xyz.com"
                 },
                 {
                   "title": "Support",
