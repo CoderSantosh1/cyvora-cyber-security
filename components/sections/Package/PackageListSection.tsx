@@ -18,7 +18,6 @@ export default function PackageListSection({ data, header = true }: { data: Pric
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {data.plans.map((p, i) => <PlanCard key={p.name} p={p} i={i} price={p.monthly ? fmt(p.monthly) : null} ctaUrl={data.ctaUrl} />)}
         </div>
-        <p className="mt-10 text-center text-sm text-muted">{data.footnote}</p>
       </section>
     </Band>
   );

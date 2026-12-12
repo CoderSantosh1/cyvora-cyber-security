@@ -38,7 +38,6 @@ export interface WhyItem { title: string; text: string; icon: string }
 export interface Step { number: string; title: string; text: string }
 export interface Post { id: string; day: string; month: string; tag: string; read: string; image: string; title: string; excerpt: string; body: string[] }
 export interface TeamMember { name: string; role: string; bio: string }
-export interface Job { title: string; place: string; type: string }
 export interface Faq { question: string; answer: string }
 export interface Quote { quote: string; name: string; role: string }
 export interface ValueItem { title: string; text: string }
@@ -65,8 +64,6 @@ export interface FaqListData { label: string; title: string; faqs: Faq[] }
 export interface CtaBannerData { title: string; text: string; image: string; buttons: ButtonItem[] }
 export interface BlogData { label: string; title: string; buttonText: string; buttonUrl: string; relatedTitle: string; posts: Post[] }
 export interface TeamData { label: string; title: string; image: string; members: TeamMember[] }
-export interface CareerPerksData { label: string; title: string; items: string[] }
-export interface CareerListingData { label: string; title: string; applyText: string; applyUrl: string; jobs: Job[] }
 export interface ContactInfoData { items: InfoItem[] }
 export interface ContactFormData {
   namePlaceholder: string; emailPlaceholder: string; phonePlaceholder: string; companyPlaceholder: string; servicePlaceholder: string;

@@ -66,7 +66,7 @@ export default function Footer({ data }: { data: FooterData }) {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-7 text-[15px] text-muted sm:flex-row sm:items-center">
-          <p>{data.copyright} <a href={data.labelUrl} className="text-cyan hover:text-red-400">{data.label}</a></p>
+          <p>{data.copyright} <a href={data.labelUrl} target="_blank" rel="noopener noreferrer" className="text-cyan hover:text-red-400">{data.label}</a></p>
 
           <ul className="flex flex-wrap gap-x-7 gap-y-2">
             {data.legalLinks.map((l) => (<li key={l.url}><Link href={l.url} className="hover:text-cyan">{l.label}</Link></li>))}

@@ -24,10 +24,6 @@
                 {
                   "label": "Our Team",
                   "url": "/team/"
-                },
-                {
-                  "label": "Careers",
-                  "url": "/careers/"
                 }
               ]
             },
@@ -114,10 +110,6 @@
               "url": "/team/"
             },
             {
-              "label": "Careers",
-              "url": "/careers/"
-            },
-            {
               "label": "Case Studies",
               "url": "/case-studies/"
             },
@@ -199,22 +191,11 @@
         "Banner": {
           "variants": {
             "CyvoraBanner1": {
-              "tagline": "Managed Cyber Defense",
+              "tagline": "",
               "title": "ZERO BREACH",
               "description": "Cyvora watches your networks, cloud and people around the clock, so attacks are found and stopped before they cost you a single rupee.",
               "image": "/image/home/hero.webp",
-              "buttons": [
-                {
-                  "label": "Get Protected",
-                  "url": "/book-audit/",
-                  "variant": "solid"
-                },
-                {
-                  "label": "Explore Services",
-                  "url": "/services/",
-                  "variant": "outline"
-                }
-              ],
+              "buttons": [],
               "stats": [
                 {
                   "value": "1,900+",
@@ -374,18 +355,6 @@
                 {
                   "label": "Our Team",
                   "url": "/team/"
-                }
-              ]
-            },
-            "CyvoraCareersPageBanner1": {
-              "label": "Careers",
-              "title": "Build the future of cyber defence",
-              "description": "Join a team that stops real attacks every day and invests in your growth.",
-              "image": "/image/home/hero.webp",
-              "breadcrumbs": [
-                {
-                  "label": "Careers",
-                  "url": "/careers/"
                 }
               ]
             },
@@ -1215,57 +1184,6 @@
             }
           }
         },
-        "CareerPerks": {
-          "variants": {
-            "CyvoraCareerPerks1": {
-              "label": "Perks",
-              "title": "Why people stay at Cyvora",
-              "items": [
-                "Learning budget for certifications",
-                "Flexible hybrid work",
-                "Health cover for you and family",
-                "Bug bounty and conference sponsorship"
-              ]
-            }
-          }
-        },
-        "CareerListing": {
-          "variants": {
-            "CyvoraCareerListing1": {
-              "label": "Open Roles",
-              "title": "Find your place on the team",
-              "applyText": "Apply",
-              "applyUrl": "/contact/",
-              "jobs": [
-                {
-                  "title": "SOC Analyst (Tier 2)",
-                  "place": "Bengaluru · Hybrid",
-                  "type": "Full-time"
-                },
-                {
-                  "title": "Senior Penetration Tester",
-                  "place": "Remote · India",
-                  "type": "Full-time"
-                },
-                {
-                  "title": "Cloud Security Engineer",
-                  "place": "Bengaluru",
-                  "type": "Full-time"
-                },
-                {
-                  "title": "Customer Success Manager",
-                  "place": "Mumbai · Hybrid",
-                  "type": "Full-time"
-                },
-                {
-                  "title": "Security Research Intern",
-                  "place": "Bengaluru",
-                  "type": "6 months"
-                }
-              ]
-            }
-          }
-        },
         "ContactInfo": {
           "variants": {
             "CyvoraContactInfo1": {
@@ -1383,7 +1301,7 @@
                 },
                 {
                   "heading": "Your rights",
-                  "text": "You can ask to access, correct or delete your personal data at any time by writing to hello@cyvora.example."
+                  "text": "You can ask to access, correct or delete your personal data at any time by writing to info@xyz.com."
                 }
               ]
             },
