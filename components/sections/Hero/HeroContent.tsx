@@ -11,8 +11,8 @@ export function HeroContent({ label, title, text, crumbs, actions, stats, size =
   const tall = size === "tall";
   const v = tall ? "display" : "page";
   return tall ? (
-    <div className="relative mx-auto flex min-h-[780px] max-w-[1256px] flex-col px-5 pb-10 pt-36 sm:px-8 lg:min-h-[900px] lg:px-0 lg:pb-[62px] lg:pt-[168px]">
-      <div className="flex flex-col items-start gap-6 lg:gap-7">
+    <div className="relative mx-auto flex min-h-[780px] max-w-[1256px] flex-col px-5 pb-10 pt-36 sm:px-8 lg:min-h-[900px] lg:px-0 lg:pb-[62px] lg:pt-[162px]">
+      <div className="flex flex-col items-start gap-6 lg:-ml-2.5 lg:gap-7">
         {label && <SectionLabel className="animate-fade-up">{label}</SectionLabel>}
         <HeroTitle variant={v}>{title}</HeroTitle>
         {text && <HeroText variant={v}>{text}</HeroText>}
