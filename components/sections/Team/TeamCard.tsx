@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { TeamMember } from "@/type/section";
 
 export function TeamCard({ m, i, image }: { m: TeamMember; i: number; image: string }) {

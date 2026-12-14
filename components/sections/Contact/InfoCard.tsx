@@ -1,4 +1,4 @@
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { InfoItem } from "@/type/section";
 
 export function InfoCard({ item, i }: { item: InfoItem; i: number }) {

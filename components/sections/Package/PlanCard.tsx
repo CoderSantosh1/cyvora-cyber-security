@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Check } from "@/components/ui/Icons";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { Plan } from "@/type/section";
 
 export function PlanCard({ p, i, price, ctaUrl }: { p: Plan; i: number; price: string | null; ctaUrl: string }) {

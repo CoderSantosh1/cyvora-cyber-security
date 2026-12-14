@@ -1,5 +1,5 @@
 "use client";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 
 export function FaqItem({ q, a, open, onToggle, i }: { q: string; a: string; open: boolean; onToggle: () => void; i: number }) {
   return (

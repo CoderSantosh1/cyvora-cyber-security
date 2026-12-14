@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "@/components/ui/Icons";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { CaseStudy } from "@/type/section";
 
 export function CaseCard({ c, i = 0 }: { c: CaseStudy; i?: number }) {

@@ -1,5 +1,5 @@
 import { StepIcon } from "@/components/ui/Icons";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { Step } from "@/type/section";
 
 export function StepCard({ step, i }: { step: Step; i: number }) {

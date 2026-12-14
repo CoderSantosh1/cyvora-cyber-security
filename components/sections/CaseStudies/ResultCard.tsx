@@ -1,4 +1,4 @@
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { StatItem } from "@/type/section";
 
 export function ResultCard({ result, i }: { result: StatItem; i: number }) {

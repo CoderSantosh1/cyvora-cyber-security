@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Icon, Arrow } from "@/components/ui/Icons";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { Service } from "@/type/section";
 
 export function ServiceCard({ s, i = 0 }: { s: Service; i?: number }) {

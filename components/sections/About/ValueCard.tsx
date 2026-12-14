@@ -1,4 +1,4 @@
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { ValueItem } from "@/type/section";
 
 export function ValueCard({ item, i }: { item: ValueItem; i: number }) {

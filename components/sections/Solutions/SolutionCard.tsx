@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Arrow, Icon } from "@/components/ui/Icons";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { Solution } from "@/type/section";
 
 export function SolutionCard({ s, i, linkText }: { s: Solution; i: number; linkText: string }) {

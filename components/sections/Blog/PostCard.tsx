@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "@/components/ui/Icons";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { Post } from "@/type/section";
 
 export function PostCard({ p, i = 0 }: { p: Post; i?: number }) {

@@ -1,5 +1,5 @@
 import { Icon } from "@/components/ui/Icons";
-import { delay } from "@/lib/utils";
+import { delay } from "@/components/ui/delay";
 import type { WhyItem } from "@/type/section";
 
 export function WhyCard({ w, i }: { w: WhyItem; i: number }) {

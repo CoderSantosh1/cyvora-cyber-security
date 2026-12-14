@@ -18,12 +18,12 @@ export default function Header({ data }: { data: HeaderData }) {
 
   return (
     <header className="absolute inset-x-0 top-0 z-40">
-      <div className="mx-auto mt-6 flex h-14 max-w-[1256px] items-center justify-between px-5 sm:px-8 lg:mt-8 lg:px-0">
+      <div className="mx-auto mt-6 flex h-14 max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:mt-8 lg:px-8">
         <div className="relative z-50"><Logo text={data.logoText} url={data.logoUrl} /></div>
-        <nav className="hidden items-center gap-9 lg:flex" aria-label="Main">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-9" aria-label="Main">
           {data.navigation.map((it) => (
             <div key={it.label} className="group relative">
-              <Link href={it.url} aria-current={isActive(it) ? "page" : undefined} className={`relative flex items-center gap-1.5 py-2 text-base font-medium transition-colors hover:text-cyan after:absolute after:-bottom-0.5 after:left-0 after:h-0.5 after:rounded-full after:bg-cyan after:transition-all after:duration-300 ${isActive(it) ? "text-cyan after:w-full" : "text-white after:w-0"}`}>
+              <Link href={it.url} aria-current={isActive(it) ? "page" : undefined} className={`relative flex items-center gap-1.5 whitespace-nowrap py-2 text-[15px] font-medium xl:text-base transition-colors hover:text-cyan after:absolute after:-bottom-0.5 after:left-0 after:h-0.5 after:rounded-full after:bg-cyan after:transition-all after:duration-300 ${isActive(it) ? "text-cyan after:w-full" : "text-white after:w-0"}`}>
                 {it.label}
                 {it.dropdown && <Chevron className="size-3.5 transition-transform group-hover:rotate-180" />}
               </Link>
