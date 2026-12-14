@@ -37,9 +37,9 @@ export interface Plan { name: string; desc: string; monthly: number | null; popu
 export interface WhyItem { title: string; text: string; icon: string }
 export interface Step { number: string; title: string; text: string }
 export interface Post { id: string; day: string; month: string; tag: string; read: string; image: string; title: string; excerpt: string; body: string[] }
-export interface TeamMember { name: string; role: string; bio: string }
+export interface TeamMember { name: string; role: string; bio: string; image: string }
 export interface Faq { question: string; answer: string }
-export interface Quote { quote: string; name: string; role: string }
+export interface Quote { quote: string; name: string; role: string; avatar: string }
 export interface ValueItem { title: string; text: string }
 export interface InfoItem { title: string; value: string }
 export interface PolicySection { heading: string; text: string }
@@ -63,7 +63,7 @@ export interface TestimonialData { title: string; rating: string; ratingText: st
 export interface FaqListData { label: string; title: string; faqs: Faq[] }
 export interface CtaBannerData { title: string; text: string; image: string; buttons: ButtonItem[] }
 export interface BlogData { label: string; title: string; buttonText: string; buttonUrl: string; relatedTitle: string; posts: Post[] }
-export interface TeamData { label: string; title: string; image: string; members: TeamMember[] }
+export interface TeamData { label: string; title: string; members: TeamMember[] }
 export interface ContactInfoData { items: InfoItem[] }
 export interface ContactFormData {
   namePlaceholder: string; emailPlaceholder: string; phonePlaceholder: string; companyPlaceholder: string; servicePlaceholder: string;

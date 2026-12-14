@@ -26,7 +26,7 @@ export default function TestimonialSection({ data }: { data: TestimonialData }) 
             <div key={i} className="animate-fade-up">
               <p className="mt-2 font-display text-xl leading-9 font-medium sm:text-2xl">{q.quote}</p>
               <div className="mt-8 flex items-center gap-4">
-                <span className="grid size-14 place-items-center rounded-full bg-gradient-to-br from-cyan to-blue-500 font-display text-lg font-bold text-ink">{q.name.split(" ").map((w) => w[0]).join("")}</span>
+                <Image src={q.avatar} alt={q.name} width={64} height={64} className="size-16 shrink-0 rounded-full border-2 border-cyan/60 object-cover" />
                 <div><div className="font-semibold">{q.name}</div><div className="text-sm text-muted">{q.role}</div></div>
               </div>
             </div>

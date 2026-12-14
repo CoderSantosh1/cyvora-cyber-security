@@ -7,7 +7,7 @@ export default function TeamSection({ data }: { data: TeamData }) {
   return (
     <Section>
       <SectionHeader label={data.label} title={data.title} />
-      <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{data.members.map((m, i) => <TeamCard key={m.name} m={m} i={i} image={data.image} />)}</div>
+      <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{data.members.map((m, i) => <TeamCard key={m.name} m={m} i={i} />)}</div>
     </Section>
   );
 }
