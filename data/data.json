@@ -66,16 +66,13 @@
                 }
               ]
             },
-            {
-              "label": "Case Studies",
-              "url": "/case-studies/"
-            },
+           
             {
               "label": "Blog",
               "url": "/blog/"
             },
             {
-              "label": "Others",
+              "label": "Pages",
               "dropdown": true,
               "dropdownItems": [
                 {
@@ -85,6 +82,10 @@
                 {
                   "label": "Our Team",
                   "url": "/team/"
+                },
+                 {
+              "label": "Case Studies",
+              "url": "/case-studies/"
                 },
                 {
                   "label": "Why Choose Us",
