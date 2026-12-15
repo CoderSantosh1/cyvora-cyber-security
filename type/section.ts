@@ -11,7 +11,7 @@ export interface Breadcrumb { label: string; url?: string }
 
 /* ---------- common ---------- */
 export interface MetadataData { title: string; titleTemplate: string; description: string; language: string }
-export interface NavItem { label: string; url: string; dropdown?: boolean; dropdownItems?: LinkItem[] }
+export interface NavItem { label: string; url?: string; dropdown?: boolean; dropdownItems?: LinkItem[] }
 export interface HeaderData { logoText: string; logoUrl: string; navigation: NavItem[]; ctaText: string; ctaUrl: string }
 export interface FooterData {
   logoText: string; description: string; company: LinkItem[]; services: LinkItem[];
@@ -36,8 +36,11 @@ export interface CaseStudy { id: string; title: string; tag: string; image: stri
 export interface Plan { name: string; desc: string; monthly: number | null; popular: boolean; features: string[] }
 export interface WhyItem { title: string; text: string; icon: string }
 export interface Step { number: string; title: string; text: string }
-export interface Post { id: string; day: string; month: string; tag: string; read: string; image: string; title: string; excerpt: string; body: string[] }
-export interface TeamMember { name: string; role: string; bio: string; image: string }
+export interface Post { id: string; day: string; month: string; tag: string; read: string; image: string; title: string; excerpt: string; body: string[]; year: string; time: string }
+export interface TeamMember {
+  id: string; name: string; role: string; bio: string; image: string;
+  experience: string; projects: string; email: string; about: string[]; skills: string[]; certifications: string[];
+}
 export interface Faq { question: string; answer: string }
 export interface Quote { quote: string; name: string; role: string; avatar: string }
 export interface ValueItem { title: string; text: string }
@@ -74,3 +77,17 @@ export interface BookFormData {
   slots: string[]; areas: string[]; teamSizes: string[]; areaTitle: string; dateTitle: string; buttonText: string; successTitle: string; successText: string;
 }
 export interface PolicyData { title: string; slug: string; updated: string; sections: PolicySection[] }
+export interface TeamDetailSettings {
+  aboutTitle: string; skillsTitle: string; certTitle: string; experienceLabel: string; projectsLabel: string;
+  ctaText: string; ctaUrl: string; moreLabel: string; moreTitle: string;
+}
+export interface ContactMapData { label: string; title: string; query: string; linkText: string }
+export interface Award { year: string; title: string; by: string; text: string }
+export interface AwardsData { label: string; title: string; items: Award[] }
+export interface MissionItem { icon: string; title: string; text: string; points: string[] }
+export interface MissionData { label: string; title: string; cards: MissionItem[] }
+export interface Partner { name: string; type: string; text: string }
+export interface PartnersData { label: string; title: string; text: string; items: Partner[]; ctaTitle: string; ctaText: string; buttonText: string; buttonUrl: string }
+export interface ComparisonRow { feature: string; us: string; other: string }
+export interface ComparisonData { label: string; title: string; usTitle: string; otherTitle: string; rows: ComparisonRow[] }
+export interface NotFoundData { code: string; title: string; text: string; buttons: ButtonItem[]; linksTitle: string; links: LinkItem[] }

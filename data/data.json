@@ -14,18 +14,7 @@
           "navigation": [
             {
               "label": "Home",
-              "url": "/",
-              "dropdown": true,
-              "dropdownItems": [
-                {
-                  "label": "About Us",
-                  "url": "/about/"
-                },
-                {
-                  "label": "Our Team",
-                  "url": "/team/"
-                }
-              ]
+              "url": "/"
             },
             {
               "label": "Services",
@@ -86,6 +75,44 @@
               "url": "/blog/"
             },
             {
+              "label": "Others",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "About Us",
+                  "url": "/about/"
+                },
+                {
+                  "label": "Our Team",
+                  "url": "/team/"
+                },
+                {
+                  "label": "Why Choose Us",
+                  "url": "/why-choose-us/"
+                },
+                {
+                  "label": "Mission & Vision",
+                  "url": "/mission-vision/"
+                },
+                {
+                  "label": "Awards",
+                  "url": "/awards/"
+                },
+                {
+                  "label": "Partners",
+                  "url": "/partners/"
+                },
+                {
+                  "label": "Pricing",
+                  "url": "/pricing/"
+                },
+                {
+                  "label": "FAQ",
+                  "url": "/faq/"
+                }
+              ]
+            },
+            {
               "label": "Contact",
               "url": "/contact/"
             }
@@ -108,6 +135,22 @@
             {
               "label": "Our Team",
               "url": "/team/"
+            },
+            {
+              "label": "Why Choose Us",
+              "url": "/why-choose-us/"
+            },
+            {
+              "label": "Mission & Vision",
+              "url": "/mission-vision/"
+            },
+            {
+              "label": "Awards",
+              "url": "/awards/"
+            },
+            {
+              "label": "Partners",
+              "url": "/partners/"
             },
             {
               "label": "Case Studies",
@@ -224,7 +267,12 @@
               "title": "Security people you can actually call",
               "description": "Cyvora began in 2014 with a simple idea: every Indian business deserves the same protection as a bank.",
               "image": "/image/home/hero.webp",
-              "breadcrumbs": []
+              "breadcrumbs": [
+                {
+                  "label": "About Us",
+                  "url": "/about/"
+                }
+              ]
             },
             "CyvoraServicesPageBanner1": {
               "label": "Our Services",
@@ -389,12 +437,53 @@
               "image": "/image/home/hero.webp",
               "breadcrumbs": []
             },
-            "CyvoraNotFoundPageBanner1": {
-              "label": "Error 404",
-              "title": "This page has been quarantined",
-              "description": "The page you are looking for does not exist or has moved. Head back home and we will keep you safe.",
-              "image": "/image/home/hero.webp",
-              "breadcrumbs": []
+            "CyvoraAwardsPageBanner1": {
+              "label": "Awards",
+              "title": "Work that has been recognised",
+              "description": "Milestones our team and clients have helped us reach.",
+              "image": "/image/common/team.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Awards",
+                  "url": "/awards/"
+                }
+              ]
+            },
+            "CyvoraMissionPageBanner1": {
+              "label": "Mission & Vision",
+              "title": "Why Cyvora exists",
+              "description": "The purpose behind every alert we investigate.",
+              "image": "/image/about/about.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Mission & Vision",
+                  "url": "/mission-vision/"
+                }
+              ]
+            },
+            "CyvoraPartnersPageBanner1": {
+              "label": "Partners",
+              "title": "Stronger together",
+              "description": "The partners who help us protect our clients.",
+              "image": "/image/contact/contact.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Partners",
+                  "url": "/partners/"
+                }
+              ]
+            },
+            "CyvoraWhyUsPageBanner1": {
+              "label": "Why Choose Us",
+              "title": "Security you can rely on",
+              "description": "What makes businesses trust Cyvora with their defence.",
+              "image": "/image/home/why.webp",
+              "breadcrumbs": [
+                {
+                  "label": "Why Choose Us",
+                  "url": "/why-choose-us/"
+                }
+              ]
             }
           }
         },
@@ -997,19 +1086,19 @@
                   "quote": "After a phishing attack cost us two days of downtime, Cyvora rebuilt our defences in under two weeks. We have not lost a minute since.",
                   "name": "Ananya Rao",
                   "role": "CTO, Northwind Retail",
-                  "avatar": "/image/testimonials/ananya-rao.svg"
+                  "avatar": "/image/testimonials/ananya-rao.webp"
                 },
                 {
                   "quote": "Their analysts feel like part of our team. Alerts that used to take us hours now close in minutes, and the monthly reports make board meetings easy.",
                   "name": "Vikram Desai",
                   "role": "CISO, Quantix Pay",
-                  "avatar": "/image/testimonials/vikram-desai.svg"
+                  "avatar": "/image/testimonials/vikram-desai.webp"
                 },
                 {
                   "quote": "We passed our SOC 2 audit on the first attempt. Cyvora handled the evidence and told us exactly what to fix.",
                   "name": "Meera Kapoor",
                   "role": "COO, Lumora Health",
-                  "avatar": "/image/testimonials/meera-kapoor.svg"
+                  "avatar": "/image/testimonials/meera-kapoor.webp"
                 }
               ]
             }
@@ -1104,7 +1193,9 @@
                     "4. Courier and customs fees. Small payment requests that lead to card theft.",
                     "5. Boss impersonation on chat apps. A message from 'the CEO' asking for gift cards or an urgent transfer.",
                     "The fix is layered: email filtering, multi-factor authentication, a simple payment verification rule and regular phishing drills so staff spot the signs."
-                  ]
+                  ],
+                  "year": "2026",
+                  "time": "10:30 AM"
                 },
                 {
                   "id": "secure-your-cloud-in-a-day",
@@ -1123,7 +1214,9 @@
                     "Apply least-privilege roles instead of broad admin policies, and review who can create new users.",
                     "Encrypt databases and snapshots, and test one restore to prove your backups work.",
                     "Finish by scheduling this checklist every quarter. Drift is the real enemy."
-                  ]
+                  ],
+                  "year": "2026",
+                  "time": "02:15 PM"
                 },
                 {
                   "id": "dpdp-act-customer-data",
@@ -1140,7 +1233,9 @@
                     "Businesses must protect data with reasonable security safeguards and report personal data breaches to the board and affected people.",
                     "Penalties can reach several hundred crore rupees, so the cost of doing nothing is far higher than the cost of preparing.",
                     "Start by mapping what personal data you hold, where it lives and who can access it. Then fix retention, consent and incident response in that order."
-                  ]
+                  ],
+                  "year": "2026",
+                  "time": "09:00 AM"
                 }
               ]
             }
@@ -1156,37 +1251,151 @@
                   "name": "Arjun Mehta",
                   "role": "Founder & CEO",
                   "bio": "Former CERT-In analyst with 15 years in offensive security.",
-                  "image": "/image/team/arjun-mehta.svg"
+                  "image": "/image/team/arjun-mehta.webp",
+                  "id": "arjun-mehta",
+                  "experience": "15+",
+                  "projects": "320+",
+                  "about": [
+                    "Arjun started Cyvora after years of responding to breaches that basic hygiene could have stopped. The goal was simple: give growing businesses the same defence that large banks get.",
+                    "Today Arjun sets the company's direction, reviews high-severity incidents and still joins red-team exercises."
+                  ],
+                  "skills": [
+                    "Offensive security",
+                    "Incident response",
+                    "Security strategy",
+                    "Threat intelligence"
+                  ],
+                  "certifications": [
+                    "CISSP",
+                    "OSCP",
+                    "CISM"
+                  ],
+                  "email": "arjun@xyz.com"
                 },
                 {
                   "name": "Priya Nair",
                   "role": "Chief Security Officer",
                   "bio": "CISSP-certified leader who built SOCs for two national banks.",
-                  "image": "/image/team/priya-nair.svg"
+                  "image": "/image/team/priya-nair.webp",
+                  "id": "priya-nair",
+                  "experience": "14+",
+                  "projects": "210+",
+                  "about": [
+                    "Priya leads security across Cyvora and its clients, turning risk into a plan that boards and engineers can both follow.",
+                    "Before Cyvora, Priya built security operations centres for two national banks."
+                  ],
+                  "skills": [
+                    "SOC design",
+                    "Risk management",
+                    "Zero Trust",
+                    "Security governance"
+                  ],
+                  "certifications": [
+                    "CISSP",
+                    "CCSP",
+                    "ISO 27001 Lead Implementer"
+                  ],
+                  "email": "priya@xyz.com"
                 },
                 {
                   "name": "Rohan Iyer",
                   "role": "Head of Penetration Testing",
                   "bio": "OSCP and OSCE certified, top-ranked on national bug bounty boards.",
-                  "image": "/image/team/rohan-iyer.svg"
+                  "image": "/image/team/rohan-iyer.webp",
+                  "id": "rohan-iyer",
+                  "experience": "9+",
+                  "projects": "450+",
+                  "about": [
+                    "Rohan runs the penetration testing practice, breaking into systems with permission so attackers cannot.",
+                    "Every report from the team ends with fixes that developers can act on the same week."
+                  ],
+                  "skills": [
+                    "Web and API testing",
+                    "Network penetration",
+                    "Red teaming",
+                    "Bug bounty research"
+                  ],
+                  "certifications": [
+                    "OSCP",
+                    "OSCE",
+                    "CEH"
+                  ],
+                  "email": "rohan@xyz.com"
                 },
                 {
                   "name": "Sneha Kulkarni",
                   "role": "Head of Cloud Security",
                   "bio": "Architect behind cloud hardening programmes for 60+ fintech teams.",
-                  "image": "/image/team/sneha-kulkarni.svg"
+                  "image": "/image/team/sneha-kulkarni.webp",
+                  "id": "sneha-kulkarni",
+                  "experience": "11+",
+                  "projects": "160+",
+                  "about": [
+                    "Sneha designs the cloud hardening programmes used by Cyvora's fintech and SaaS clients.",
+                    "The focus is secure defaults, so teams can ship quickly without opening doors to attackers."
+                  ],
+                  "skills": [
+                    "AWS and Azure security",
+                    "Identity and access",
+                    "DevSecOps",
+                    "Backup and recovery"
+                  ],
+                  "certifications": [
+                    "CCSP",
+                    "AWS Security Specialty",
+                    "AZ-500"
+                  ],
+                  "email": "sneha@xyz.com"
                 },
                 {
                   "name": "Imran Sheikh",
                   "role": "SOC Director",
                   "bio": "Leads our 24/7 operations team and incident response playbooks.",
-                  "image": "/image/team/imran-sheikh.svg"
+                  "image": "/image/team/imran-sheikh.webp",
+                  "id": "imran-sheikh",
+                  "experience": "13+",
+                  "projects": "1,200+",
+                  "about": [
+                    "Imran heads the 24/7 operations team that watches client systems day and night.",
+                    "Imran writes the incident playbooks and keeps the average response time low."
+                  ],
+                  "skills": [
+                    "Security monitoring",
+                    "SIEM tuning",
+                    "Digital forensics",
+                    "Incident playbooks"
+                  ],
+                  "certifications": [
+                    "GCIH",
+                    "GCIA",
+                    "CEH"
+                  ],
+                  "email": "imran@xyz.com"
                 },
                 {
                   "name": "Divya Menon",
                   "role": "Head of Compliance",
                   "bio": "Guides clients through ISO 27001, SOC 2 and DPDP readiness.",
-                  "image": "/image/team/divya-menon.svg"
+                  "image": "/image/team/divya-menon.webp",
+                  "id": "divya-menon",
+                  "experience": "10+",
+                  "projects": "190+",
+                  "about": [
+                    "Divya guides clients through audits, from the first gap assessment to the final certificate.",
+                    "Divya's approach keeps compliance practical: evidence is collected as work happens, not the week before the audit."
+                  ],
+                  "skills": [
+                    "ISO 27001",
+                    "SOC 2 readiness",
+                    "DPDP compliance",
+                    "Policy and training"
+                  ],
+                  "certifications": [
+                    "CISA",
+                    "ISO 27001 Lead Auditor",
+                    "CDPSE"
+                  ],
+                  "email": "divya@xyz.com"
                 }
               ]
             }
@@ -1352,6 +1561,233 @@
                 {
                   "heading": "Managing cookies",
                   "text": "You can block or delete cookies in your browser settings. The site will still work."
+                }
+              ]
+            }
+          }
+        },
+        "TeamDetailSettings": {
+          "variants": {
+            "CyvoraTeamDetail1": {
+              "aboutTitle": "About",
+              "skillsTitle": "Areas of expertise",
+              "certTitle": "Certifications",
+              "experienceLabel": "Years of experience",
+              "projectsLabel": "Engagements led",
+              "ctaText": "Book a session",
+              "ctaUrl": "/book-audit/",
+              "moreLabel": "Our Team",
+              "moreTitle": "Meet more defenders"
+            }
+          }
+        },
+        "ContactMap": {
+          "variants": {
+            "CyvoraContactMap1": {
+              "label": "Find Us",
+              "title": "Visit our office",
+              "query": "Tech Park, USA",
+              "linkText": "Open in Google Maps"
+            }
+          }
+        },
+        "Awards": {
+          "variants": {
+            "CyvoraAwards1": {
+              "label": "Awards",
+              "title": "Recognition we are proud of",
+              "items": [
+                {
+                  "year": "2026",
+                  "title": "Managed Security Provider of the Year",
+                  "by": "SecureBiz Awards",
+                  "text": "For round-the-clock protection delivered to growing businesses."
+                },
+                {
+                  "year": "2025",
+                  "title": "Best Incident Response Team",
+                  "by": "Cyber Defence Summit",
+                  "text": "For containing ransomware attacks before data could leave."
+                },
+                {
+                  "year": "2025",
+                  "title": "Cloud Security Excellence",
+                  "by": "CloudSafe Forum",
+                  "text": "For hardening programmes across fintech and SaaS teams."
+                },
+                {
+                  "year": "2024",
+                  "title": "Fast-Growing Cyber Company",
+                  "by": "TechRise India",
+                  "text": "For helping hundreds of small businesses get secure."
+                },
+                {
+                  "year": "2024",
+                  "title": "Customer Trust Award",
+                  "by": "SME Connect",
+                  "text": "For clear reporting and support that clients rely on."
+                },
+                {
+                  "year": "2023",
+                  "title": "Innovation in Threat Hunting",
+                  "by": "InfoSec Circle",
+                  "text": "For spotting early signs of attack in client environments."
+                }
+              ]
+            }
+          }
+        },
+        "MissionVision": {
+          "variants": {
+            "CyvoraMission1": {
+              "label": "Mission & Vision",
+              "title": "What drives us every day",
+              "cards": [
+                {
+                  "icon": "shield",
+                  "title": "Our Mission",
+                  "text": "Give every growing business security that is strong, honest and simple to live with.",
+                  "points": [
+                    "Stop attacks before they cost money",
+                    "Explain risk in plain language",
+                    "Respond in minutes, not days"
+                  ]
+                },
+                {
+                  "icon": "cloud",
+                  "title": "Our Vision",
+                  "text": "A digital India where a small company is as hard to breach as a large bank.",
+                  "points": [
+                    "Security within reach of every team",
+                    "A skilled and diverse defender community",
+                    "Trust built into every online service"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Partners": {
+          "variants": {
+            "CyvoraPartners1": {
+              "label": "Partners",
+              "title": "Technology and service partners",
+              "text": "We work with specialists so your protection has no gaps.",
+              "items": [
+                {
+                  "name": "Northwind",
+                  "type": "Cloud Infrastructure",
+                  "text": "Resilient hosting and backup for client workloads."
+                },
+                {
+                  "name": "Lumora",
+                  "type": "Endpoint Protection",
+                  "text": "Detection and response agents for laptops and servers."
+                },
+                {
+                  "name": "Quantix",
+                  "type": "Identity Platform",
+                  "text": "Single sign-on and multi-factor authentication."
+                },
+                {
+                  "name": "Voltedge",
+                  "type": "Network Security",
+                  "text": "Next-generation firewalls and secure remote access."
+                },
+                {
+                  "name": "Helixa",
+                  "type": "Compliance Automation",
+                  "text": "Evidence collection for ISO 27001 and SOC 2 audits."
+                },
+                {
+                  "name": "Orbitly",
+                  "type": "Threat Intelligence",
+                  "text": "Early warnings about campaigns targeting your sector."
+                }
+              ],
+              "ctaTitle": "Become a partner",
+              "ctaText": "Resell, integrate or deliver services with us.",
+              "buttonText": "Talk to us",
+              "buttonUrl": "/contact/"
+            }
+          }
+        },
+        "Comparison": {
+          "variants": {
+            "CyvoraComparison1": {
+              "label": "The Difference",
+              "title": "Cyvora compared with a typical provider",
+              "usTitle": "Cyvora",
+              "otherTitle": "Typical provider",
+              "rows": [
+                {
+                  "feature": "Monitoring",
+                  "us": "24/7 by real analysts",
+                  "other": "Office hours or alerts only"
+                },
+                {
+                  "feature": "Response time",
+                  "us": "12 minutes on average",
+                  "other": "Next business day"
+                },
+                {
+                  "feature": "Reporting",
+                  "us": "Plain-language monthly review",
+                  "other": "Raw logs"
+                },
+                {
+                  "feature": "Testing",
+                  "us": "Regular penetration tests",
+                  "other": "Once, at onboarding"
+                },
+                {
+                  "feature": "Contract",
+                  "us": "Flexible monthly plans",
+                  "other": "Long lock-in"
+                }
+              ]
+            }
+          }
+        },
+        "NotFound": {
+          "variants": {
+            "CyvoraNotFound1": {
+              "code": "404",
+              "title": "Page not found",
+              "text": "This link may be broken, or the page has moved. Your security is fine, only the address is not.",
+              "buttons": [
+                {
+                  "label": "Back to Home",
+                  "url": "/",
+                  "variant": "primary"
+                },
+                {
+                  "label": "Contact Us",
+                  "url": "/contact/",
+                  "variant": "outline"
+                }
+              ],
+              "linksTitle": "Popular pages",
+              "links": [
+                {
+                  "label": "Services",
+                  "url": "/services/"
+                },
+                {
+                  "label": "Solutions",
+                  "url": "/solutions/"
+                },
+                {
+                  "label": "Case Studies",
+                  "url": "/case-studies/"
+                },
+                {
+                  "label": "Blog",
+                  "url": "/blog/"
+                },
+                {
+                  "label": "Pricing",
+                  "url": "/pricing/"
                 }
               ]
             }
