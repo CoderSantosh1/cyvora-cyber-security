@@ -17,6 +17,10 @@
               "url": "/"
             },
             {
+                  "label": "About Us",
+                  "url": "/about/"
+                },
+            {
               "label": "Services",
               "url": "/services/",
               "dropdown": true,
@@ -75,10 +79,7 @@
               "label": "Pages",
               "dropdown": true,
               "dropdownItems": [
-                {
-                  "label": "About Us",
-                  "url": "/about/"
-                },
+                
                 {
                   "label": "Our Team",
                   "url": "/team/"
